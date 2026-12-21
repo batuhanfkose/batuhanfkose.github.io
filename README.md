@@ -25,8 +25,6 @@ HTMLファイル単体で動作するポートフォリオです。上記の手�
 | [StockFlow](https://github.com/batuhanfkose/stockflow-jawa) | Java · Spring Boot | Early development / 開発初期 |
 | SafeBite Japan | Flutter · Japanese OCR | Prototype; source private / 試作・ソース非公開 |
 | [BlogForge](https://github.com/batuhanfkose/BlogForge-project) | HTML · CSS · JavaScript | Coursework / 授業制作 |
-| [Game Showcase](https://github.com/batuhanfkose/Game-showcase) | Game design | Archive / 制作記録 |
-| [Design Showcase](https://github.com/batuhanfkose/Design-showcase) | Visual design | Selected work / 作品集 |
 
 ## Deployment · 公開方法
 
