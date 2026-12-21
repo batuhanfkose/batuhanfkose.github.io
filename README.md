@@ -1,19 +1,35 @@
-# Batuhan F. Köse — Engineering Portfolio
+# Engineering Portfolio · エンジニアリングポートフォリオ
 
-Software development student based in Japan, exploring backend engineering, mobile applications and frontend development.
+A responsive, bilingual project portfolio for Batuhan F. Köse, a software development student based in Japan.
 
-## Selected projects
+[GitHub profile / プロフィール](https://github.com/batuhanfkose) · [Project website source / Webサイトのソース](index.html)
 
-| Project | Focus | Status |
+## Preview locally · ローカルでの確認
+
+The portfolio is a self-contained HTML page with responsive styles, English and Japanese project descriptions, and links to the original repositories.
+
+```bash
+git clone https://github.com/batuhanfkose/batuhanfkose.github.io.git
+cd batuhanfkose.github.io
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000` in your browser. No build step or external framework is required.
+
+HTMLファイル単体で動作するポートフォリオです。上記の手順でローカルサーバーを起動し、ブラウザで確認できます。ビルドは不要です。
+
+## Projects · 制作実績
+
+| Project | Technology | Status |
 | --- | --- | --- |
-| [StockFlow](https://github.com/batuhanfkose/stockflow-jawa) | Java · Spring Boot | Early development |
-| SafeBite Japan | Flutter · Japanese OCR | Mobile prototype; source currently private |
-| [BlogForge](https://github.com/batuhanfkose/BlogForge-project) | HTML · CSS · JavaScript | Coursework |
-| [Game Showcase](https://github.com/batuhanfkose/Game-showcase) | Game design | Archived presentation |
-| [Design Showcase](https://github.com/batuhanfkose/Design-showcase) | Visual design | Selected work |
+| [StockFlow](https://github.com/batuhanfkose/stockflow-jawa) | Java · Spring Boot | Early development / 開発初期 |
+| SafeBite Japan | Flutter · Japanese OCR | Prototype; source private / 試作・ソース非公開 |
+| [BlogForge](https://github.com/batuhanfkose/BlogForge-project) | HTML · CSS · JavaScript | Coursework / 授業制作 |
+| [Game Showcase](https://github.com/batuhanfkose/Game-showcase) | Game design | Archive / 制作記録 |
+| [Design Showcase](https://github.com/batuhanfkose/Design-showcase) | Visual design | Selected work / 作品集 |
 
-## 日本語
+## Deployment · 公開方法
 
-日本でソフトウェア開発を学び、バックエンド開発、モバイルアプリ、フロントエンドの制作に取り組んでいます。上記のリポジトリでは開発中のプロジェクトや過去の制作実績を紹介しています。
+This repository is structured for GitHub Pages with `index.html` at the root. For deployment, configure GitHub Pages to publish from the `main` branch and root directory.
 
-[GitHub profile / プロフィール](https://github.com/batuhanfkose)
+GitHub Pagesでは、公開元を`main`ブランチのルートディレクトリに設定することで公開できます。
