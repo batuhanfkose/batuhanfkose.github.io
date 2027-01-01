@@ -261,7 +261,7 @@ function render() {
   document.documentElement.dataset.theme = dark ? 'dark':'light';
   document.documentElement.lang = state.lang;
   const label = navLabels().find(x=>x[0]===tab)[1];
-  app.innerHTML = '<div class="shell"><aside class="rail">'+brand+nav(false)+'<div class="rail-foot">'+icon('gate')+' JLPT N3 / N2 / N1</div></aside>'+
+  app.innerHTML = '<div class="shell"><aside class="rail">'+brand+nav(false)+'<div class="rail-foot">'+icon('gate')+' JLPT N3</div></aside>'+
     '<main class="main"><header class="top">'+brand+'<span class="head-label">'+label+'</span><div class="top-tools">'+
     '<span class="top-pill level">'+state.level+'</span>'+
     iconBtn(t('Temayı değiştir'),'theme',dark?'sun':'moon')+

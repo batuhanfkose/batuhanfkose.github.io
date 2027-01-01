@@ -95465,7 +95465,7 @@ $0(){return this.a.abh(this.b.a)},
 $S:0}
 A.AC.prototype={
 ag(){var s=t.s
-return new A.VB(A.b(["https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80","https://images.unsplash.com/photo-1549692520-acc6669e2f0c?auto=format&fit=crop&w=1200&q=80","https://images.unsplash.com/photo-1543872084-c7bd3822856f0c?auto=format&fit=crop&w=1200&q=80","https://images.unsplash.com/photo-1514517486081-93d6192a7d7b?auto=format&fit=crop&w=1200&q=80","https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80","https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=1200&q=80"],s),A.b(["Let's eat safe, explore more.","Find food that fits your profile.","Scan menus before you order.","Hidden ingredients? We help you check.","Eat with confidence in Japan.","Not sure? Ask before you eat.","Discover safer places nearby."],s))}}
+return new A.VB(A.b(["icons/Icon-192.png","icons/Icon-192.png","icons/Icon-192.png","icons/Icon-192.png","icons/Icon-192.png","icons/Icon-192.png"],s),A.b(["Let's eat safe, explore more.","Find food that fits your profile.","Scan menus before you order.","Hidden ingredients? We help you check.","Eat with confidence in Japan.","Not sure? Ask before you eat.","Discover safer places nearby."],s))}}
 A.VB.prototype={
 aq(){var s=this
 s.aI()
@@ -101495,7 +101495,7 @@ B.Hm=new A.pK(4,"initialized")
 B.Hn=new A.LS(0,"inverseHitTest")
 B.Ho=new A.LS(1,"traversalOrder")
 B.a1U=new A.amG(0,"never")
-B.Pl=new A.qJ("https://images.unsplash.com/photo-1541542684-1b49b1c2b1d1?q=80&w=800&auto=format&fit=crop")
+B.Pl=new A.qJ("icons/Icon-192.png")
 B.cx=new A.uS(3,"noRepeat")
 B.cc=new A.pX(2,"medium")
 B.Hp=new A.pL(B.Pl,null,B.eY)
