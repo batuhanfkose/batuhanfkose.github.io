@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 148">
+<style>
+#eyes{transform-origin:80px 80px;animation:blink 5.8s infinite}
+#arm:target{transform-origin:129px 84px;animation:wave .65s ease-in-out 3}
+#sad{display:none}
+#sad:target{display:inline}
+#sad:target~#smile{display:none}
+@keyframes blink{0%,92%,97%,100%{transform:scaleY(1)}94%,95%{transform:scaleY(.14)}}
+@keyframes wave{50%{transform:rotate(-32deg)}}
+@media(prefers-reduced-motion:reduce){#eyes,#arm:target{animation:none}}
+</style>
+<ellipse cx="81" cy="135" rx="58" ry="9" fill="#502739" opacity=".16"/>
+<g stroke="#652638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 112Q28 131 48 133Q59 134 67 122M97 122Q105 136 118 132Q129 127 113 112" fill="#d84138"/>
+<path id="arm" d="M123 76q19-16 23-1 4 14-15 19" fill="#e95444"/><path d="M38 87Q23 77 20 88Q19 99 37 102" fill="#e95444"/>
+<path d="M126 42q24-17 34-4l-13 8 13 9q-10 9-28-2" fill="#fff0da"/>
+<path d="M29 77C29 47 48 22 79 21c35-1 56 23 57 55 1 30-22 48-54 49-31 0-54-16-53-48Z" fill="#ef5945"/>
+<path d="M35 49q43-22 94-5l4 18Q81 46 30 66Z" fill="#fff0da"/>
+<path d="M72 46l16-3m-8-5 1 13" stroke="#d7493a" stroke-width="2.7"/>
+<path id="eyes" d="M55 78l1 5m51-5 0 5" fill="none"/><path id="sad" d="M74 94q7-9 14 0" fill="none"/><path id="smile" d="M74 87q7 11 14 0" fill="none"/>
+</g><ellipse cx="47" cy="90" rx="8" ry="4" fill="#ffa594"/><ellipse cx="116" cy="90" rx="8" ry="4" fill="#ffa594"/>
+</svg>

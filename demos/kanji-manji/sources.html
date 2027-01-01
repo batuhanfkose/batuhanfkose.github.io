@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veri kaynakları · Kanji Manji</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><p><strong>Public demo:</strong> only the N3 path (96 cards written for this app) is included. N2/N1 lists and imported study-file kanji are left out. / 公開デモはN3の96枚のみです。</p><main class="session-inner">
+<h1>Veri kaynakları</h1>
+<section class="card stack">
+<h2>Çalışma seviyeleri</h2>
+<p>N2 ve N1 sınıfları JLPT Sensei çalışma listelerine dayanır. JLPT güncel sınav için kesin bir kanji listesi yayımlamaz. N3 yolu uygulamadaki 96 kartlık 12 dersten oluşur; resmî bir N3 listesi değildir.</p>
+<div><a href="https://jlptsensei.com/jlpt-n2-kanji-list/">N2 listesi</a> · <a href="https://jlptsensei.com/jlpt-n1-kanji-list/">N1 listesi</a> · <a href="https://www.jlpt.jp/e/faq/">JLPT SSS</a></div>
+</section>
+<section class="card stack">
+<h2>Japonca sözlük verisi</h2>
+<p>KANJIDIC2 Japonca okunuş, klasik radikal, çizgi sayısı ve kullanım sıklığı sağlar. JMdict, örnek kelimelerin yazılış ve okunuşlarını kontrol etmek ve ek kelimeler sağlamak için kullanılır. Kaynakların sahibi ve yayıncısı Electronic Dictionary Research and Development Group’tur. Seçki ve JSON dönüşümleri Aralık 2026 tarihli Kanji Manji yayını için hazırlandı.</p>
+<p>Türkçe ders metinleri, çeviriler ve hafıza hikâyeleri uygulama için yazıldı. JMdict’ten gelen ve Türkçesi bulunmayan kayıtların anlam alanı boş kalır. Türkçe anlamı olmayan kartlar “Türkçe anlam yok” diye işaretlenir ve anlam sorularında kullanılmaz.</p>
+<div><a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project">KANJIDIC2</a> · <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project">JMdict</a> · <a href="https://www.edrdg.org/edrdg/licence.html">EDRDG telif ve lisans bildirimi</a> · <a href="licenses/EDRDG-licence.html.txt">Yerel lisans kopyası</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>
+</section>
+<section class="card stack">
+<h2>İngilizce anlamlar</h2>
+<p>İngilizce anlamların tek kaynağı EDRDG’nin KANJIDIC2 (kanji) ve JMdict (kelime) dosyalarıdır; lisansları CC BY-SA 4.0’dır. Dönüşüm: kanji için İngilizce anlamların ilk üçü, kelime için yazım ve okunuşu eşleşen kaydın ilk uygun anlamındaki en çok üç karşılık alınır. Dosya tarihi üretilen <code>meanings-en.js</code> başlığına yazılır. Bu yayındaki dosya 31 Aralık 2026 tarihli kaynaklardan üretildi ve 3390 kanji ile 762 kelime anlamı içerir. 81 bileşen karakteri dahil kaynakta karşılığı bulunmayan alanlar boştur ve “No English meaning” diye işaretlenir. Ders cümleleri, hafıza hikâyeleri, soru açıklamaları ve köken notları yalnız Türkçedir.</p>
+<p lang="en">English meanings come only from the EDRDG KANJIDIC2 and JMdict files, licensed under CC BY-SA 4.0. This release was generated from the 31 December 2026 files and contains meanings for 3390 kanji and 762 words. Fields without a source meaning, including 81 component characters, stay empty and are marked as missing. Japanese readings and radicals come from KANJIDIC2 and JMdict; visual components come from KanjiVG. Lesson sentences, mnemonics, question explanations and origin notes are available in Turkish only.</p>
+</section>
+<section class="card stack">
+<h2>Radikaller, bileşenler ve köken</h2>
+<p>KanjiVG (© Ulrich Apel ve katkıda bulunanlar) SVG gruplarından görsel parça, konum, biçim varyantı ve işaretlenmiş ses öğesi alanları çıkarıldı. Kaynak CC BY-SA 3.0 lisanslıdır. Lisansın izin verdiği sonraki sürüm kapsamında türetilmiş birleşik başvuru verisi CC BY-SA 4.0 ile sunulur. Klasik radikal numaraları Unicode CJKRadicals sembolleriyle eşlenir. Tarihsel notlarda ilgili kaynak kaydına bağlantı verilir.</p>
+<div><a href="https://kanjivg.tagaini.net/">KanjiVG</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="licenses/KanjiVG-COPYING.txt">Yerel lisans kopyası</a> · <a href="https://www.unicode.org/license.txt">Unicode veri lisansı</a> · <a href="https://ctext.org/shuo-wen-jie-zi">Shuōwén Jiězì</a></div>
+</section>
+<section class="card stack">
+<h2>İçe aktarma ve veri saklama</h2>
+<p>Kaynak kanjileri, beş çalışma dosyasının hedef kanji ve Japonca kelime alanlarından çıkarılmış benzersiz karakterlerden oluşur. Her kayıtta dosya bağlantısı ve KANJIDIC2 okunuşları gösterilir. N1/N2 çalışma grubuna seçilen karakterler JLPT Sensei listelerinde ayrıca eşleştirildi. Katalog, destesel örnek metinleri, tanımları ve medyayı içermez.</p>
+<p>APKG ayrıştırıcıları tarayıcıda çalışır. Kişisel Anki koleksiyonları cihazda saklanır. Çevirisi doğrulanmamış içe aktarmalar kaynak anlamıyla etiketlenir. Örnek cümleler uygulama için yazıldı.</p>
+<div><a href="vendor/sql-LICENSE.txt">sql.js</a> · <a href="vendor/fflate-LICENSE.txt">fflate</a> · <a href="vendor/fzstd-LICENSE.txt">fzstd</a> · <a href="fonts/KleeOne-OFL.txt">Klee One</a> · <a href="fonts/ZenMaruGothic-OFL.txt">Zen Maru Gothic</a></div>
+</section>
+<a href="./">Kanji Manji’ye dön</a>
+</main></body></html>
