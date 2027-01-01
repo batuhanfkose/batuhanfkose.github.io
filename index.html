@@ -1,4 +1,812 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Batuhan F. Köse — Software development portfolio in Japan."><title>Batuhan F. Köse | Engineering Portfolio</title><style>
-:root{color-scheme:light dark;--bg:#111713;--panel:#19221b;--ink:#f1f3ee;--muted:#b2bfb2;--line:#354238;--accent:#b5f59a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{max-width:1100px;margin:auto;padding:0 32px}header{display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}.brand{font-size:17px;font-weight:700;letter-spacing:-.04em}.links{display:flex;gap:18px;align-items:center}.links a{color:var(--muted);font-size:14px}.hero{padding:83px 0 70px;display:grid;grid-template-columns:3fr 1fr;gap:35px;align-items:end}.eyebrow{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.13em;font-weight:700}h1{font-size:clamp(48px,8vw,94px);line-height:.98;letter-spacing:-.075em;margin:18px 0 28px;font-weight:750}p{color:var(--muted);max-width:64ch}.hero p{font-size:19px}.jp{font-size:14px;color:var(--muted)}.focus{border-left:1px solid var(--line);padding:12px 0 6px 25px}.focus span{display:block;margin:9px 0}.focus small{color:var(--muted)}h2{font-size:26px;letter-spacing:-.04em;margin:0 0 22px}.section{border-top:1px solid var(--line);padding:42px 0}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.project{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:25px;display:flex;flex-direction:column;min-height:225px}.project h3{font-size:23px;letter-spacing:-.04em;margin:10px 0 5px}.project p{margin:8px 0}.status{font-size:12px;color:var(--accent);font-weight:650}.stack{font-size:13px;color:var(--muted);margin-top:auto;padding-top:10px}.project a{margin-top:16px;color:var(--accent);font-size:14px;font-weight:650;align-self:flex-start}.project a:hover{text-decoration:underline}.button{background:var(--accent);color:#111713;padding:13px 18px;border-radius:6px;display:inline-block;font-weight:700}.button:hover{background:#d4ffbf}footer{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--muted);font-size:13px}@media(max-width:650px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;padding:56px 0 42px}.projects{grid-template-columns:1fr}.focus{padding-left:15px}.links{gap:12px}h1{font-size:56px}}@media(prefers-color-scheme:light){:root{--bg:#f6f7f2;--panel:#fff;--ink:#17231b;--muted:#4f5f51;--line:#d2dbcf;--accent:#286832}.button{background:#286832;color:white}.button:hover{background:#154c20}}
-</style></head><body><div class="wrap"><header><a class="brand" href="#">Batuhan F. Köse</a><nav class="links" aria-label="Main navigation"><a href="#projects">Projects / 作品</a><a href="https://github.com/batuhanfkose">GitHub</a></nav></header><main><section class="hero"><div><div class="eyebrow">Software development student · Japan</div><h1>Building software<br>with purpose.</h1><p>Exploring backend engineering, mobile applications and frontend development through practical projects.</p><p lang="ja" class="jp">日本でソフトウェア開発を学びながら、バックエンド開発、モバイルアプリ、フロントエンドの制作に取り組んでいます。</p><a class="button" href="#projects">Explore my work / 作品を見る</a></div><aside class="focus"><small>Current focus / 学習分野</small><span>Java &amp; Spring Boot</span><span>Flutter &amp; Dart</span><span>Web development</span></aside></section><section class="section" id="projects"><h2>Selected projects / 制作実績</h2><div class="projects"><article class="project"><span class="status">Early development / 開発初期</span><h3>StockFlow</h3><p>Inventory and order management application in development.</p><p lang="ja" class="jp">在庫・受注管理システムの開発プロジェクト。</p><div class="stack">Java 21 · Spring Boot · Maven</div><a href="https://github.com/batuhanfkose/stockflow-jawa">View repository ↗</a></article><article class="project"><span class="status">Prototype / 試作</span><h3>SafeBite Japan</h3><p>Japanese menu recognition and dietary preference support for mobile devices.</p><p lang="ja" class="jp">日本語メニューの読み取り・食事条件の確認を支援するモバイルアプリの試作。</p><div class="stack">Flutter · Dart · ML Kit OCR</div><span class="stack">Source currently private / ソース非公開</span></article><article class="project"><span class="status">Coursework / 授業制作</span><h3>BlogForge</h3><p>Responsive static website exploring frontend layout and interaction.</p><p class="jp" lang="ja">レスポンシブレイアウトと画面構成を学ぶWeb制作。</p><div class="stack">HTML · CSS · JavaScript</div><a href="https://github.com/batuhanfkose/BlogForge-project">View repository ↗</a></article></div></section></main><footer>Batuhan F. Köse · Engineering Portfolio</footer></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Batuhan F. Köse — Software development portfolio in Japan.">
+  <meta name="color-scheme" content="light dark">
+  <title>Batuhan F. Köse | Engineering Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #111713;
+      --panel: #19221b;
+      --panel-2: #141c16;
+      --ink: #f1f3ee;
+      --muted: #b2bfb2;
+      --line: #354238;
+      --accent: #b5f59a;
+      --accent-hover: #d4ffbf;
+      --accent-ink: #111713;
+      --warn-bg: #262316;
+      --warn-line: #b89a45;
+      --warn-ink: #f0dfa2;
+      --frame-border: #3d4d41;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f2;
+        --panel: #ffffff;
+        --panel-2: #eef2ea;
+        --ink: #17231b;
+        --muted: #4b5a4d;
+        --line: #cdd7c9;
+        --accent: #225e2c;
+        --accent-hover: #174620;
+        --accent-ink: #ffffff;
+        --warn-bg: #fbf6e6;
+        --warn-line: #9a7418;
+        --warn-ink: #4c3906;
+        --frame-border: #c1ccc0;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      align-items: center;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 8px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 6px;
+    }
+
+    .links a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .hero {
+      padding: 76px 0 64px;
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+      gap: 35px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(40px, 8vw, 92px);
+      line-height: 0.99;
+      letter-spacing: -0.065em;
+      margin: 18px 0 26px;
+      font-weight: 750;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 64ch;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .jp {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .hero .jp {
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 12px 20px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: background-color 0.15s ease;
+    }
+
+    .button:hover {
+      background: var(--accent-hover);
+    }
+
+    .focus {
+      border-left: 1px solid var(--line);
+      padding: 10px 0 6px 24px;
+      min-width: 0;
+    }
+
+    .focus span {
+      display: block;
+      margin: 9px 0;
+      font-size: 15px;
+    }
+
+    .focus small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .section {
+      border-top: 1px solid var(--line);
+      padding: 44px 0 56px;
+    }
+
+    h2 {
+      font-size: 26px;
+      letter-spacing: -0.04em;
+      margin: 0 0 24px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      min-width: 0;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      overflow-wrap: anywhere;
+    }
+
+    .media-stage {
+      background: var(--panel-2);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 20px 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    .shot-frame {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 412 / 580;
+      border: 1px solid var(--frame-border);
+      border-bottom: 0;
+      border-radius: 18px 18px 0 0;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .shot-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .result-stage {
+      background: var(--panel-2);
+      border-bottom: 1px solid var(--line);
+      padding: 28px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 180px;
+    }
+
+    .result-box {
+      border: 1px solid var(--frame-border);
+      background: var(--panel);
+      border-radius: 10px;
+      padding: 18px 28px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      max-width: 100%;
+    }
+
+    .result-value {
+      font-size: 36px;
+      line-height: 1.1;
+      font-weight: 750;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+    }
+
+    .result-label {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .card-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .status {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--accent);
+      line-height: 1.4;
+    }
+
+    .project h3 {
+      font-size: 23px;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin: 2px 0 0;
+    }
+
+    .desc {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .desc p {
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .desc .jp {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .note {
+      border-left: 3px solid var(--warn-line);
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .note .jp {
+      display: block;
+      margin-top: 4px;
+      color: var(--warn-ink);
+      font-size: 12.5px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .attribution {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .inline-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 4px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .inline-link:hover {
+      color: var(--accent-hover);
+    }
+
+    .stack {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .verified {
+      border-top: 1px dashed var(--line);
+      padding-top: 10px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .verified strong {
+      color: var(--ink);
+      font-weight: 650;
+    }
+
+    .actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 650;
+      line-height: 1.25;
+      max-width: 100%;
+      text-align: center;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--accent);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--panel-2);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .project--wide {
+      grid-column: 1 / -1;
+    }
+
+    .project--wide .card-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px 24px;
+      align-items: center;
+    }
+
+    .project--wide .card-main {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .project--wide .actions {
+      margin-top: 0;
+      padding-top: 0;
+      justify-content: flex-end;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 38px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 820px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .project--wide .card-body {
+        grid-template-columns: 1fr;
+        align-items: stretch;
+      }
+
+      .project--wide .actions {
+        justify-content: flex-start;
+      }
+
+      .result-stage {
+        min-height: 150px;
+        padding: 24px 16px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .wrap {
+        padding: 0 16px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 48px 0 40px;
+        gap: 28px;
+      }
+
+      .focus {
+        padding-left: 16px;
+      }
+
+      .card-body {
+        padding: 18px 18px 20px;
+      }
+
+      .media-stage {
+        padding: 16px 16px 0;
+      }
+
+      .shot-frame {
+        aspect-ratio: 412 / 540;
+      }
+
+      .btn-primary,
+      .btn-ghost {
+        flex: 1 1 auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button,
+      .btn-primary,
+      .btn-ghost {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a href="#projects" style="position:absolute;left:-999px" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to projects</a>
+    <header>
+      <a class="brand" href="#">Batuhan F. Köse</a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#projects">Projects / <span lang="ja">作品</span></a>
+        <a href="https://github.com/batuhanfkose">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Software development student · Japan</div>
+          <h1>Building software<br>with purpose.</h1>
+          <p>Exploring backend engineering, mobile applications and frontend development through practical projects.</p>
+          <p lang="ja" class="jp">日本でソフトウェア開発を学びながら、バックエンド開発、モバイルアプリ、フロントエンドの制作に取り組んでいます。</p>
+          <a class="button" href="#projects">Explore my work / <span lang="ja">作品を見る</span></a>
+        </div>
+        <aside class="focus">
+          <small>Current focus / <span lang="ja">学習分野</span></small>
+          <span>Java &amp; Spring Boot</span>
+          <span>Flutter &amp; Dart</span>
+          <span>Web development</span>
+        </aside>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>Selected projects / <span lang="ja">制作実績</span></h2>
+
+        <div class="projects">
+          <article class="project">
+            <div class="media-stage">
+              <div class="shot-frame">
+                <img src="assets/lawpin.png" alt="LawPin mobile web preview showing Japanese law revision comparison" width="412" height="824" loading="lazy">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">CLI &amp; GitHub Action / <span lang="ja">ツール</span></span>
+                <h3>LawPin</h3>
+              </div>
+              <div class="desc">
+                <p>TypeScript CLI and GitHub Action that compares Japanese law revisions and flags lines to review.</p>
+                <p lang="ja" class="jp">日本の法令改正を比較し、確認が必要な行を示すTypeScript CLI・GitHub Action。</p>
+              </div>
+              <div class="stack">TypeScript · Node · GitHub Actions</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> CI: 154 tests passed (11 files).
+              </div>
+              <div class="actions">
+                <a class="btn-primary" href="/lawpin/">Try demo / <span lang="ja">デモ</span></a>
+                <a class="btn-ghost" href="https://github.com/batuhanfkose/lawpin">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="media-stage">
+              <div class="shot-frame">
+                <img src="assets/stockflow.png" alt="StockFlow mobile preview showing the simulated API notice and workspace summary" width="412" height="824" loading="lazy">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">Portfolio project / <span lang="ja">ポートフォリオ制作</span></span>
+                <h3>StockFlow</h3>
+              </div>
+              <div class="desc">
+                <p>Inventory and order management backend with an admin panel.</p>
+                <p lang="ja" class="jp">在庫・注文管理のバックエンドと管理画面。</p>
+              </div>
+              <div class="note">
+                Simulated API in the browser — the Java backend is not running
+                <span lang="ja" class="jp">ブラウザ内の疑似APIです（Javaバックエンドは動作していません）。</span>
+              </div>
+              <div class="stack">Java 21 · Spring Boot · PostgreSQL</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> CI: 73 tests passed. Measured (single run, 2 vCPU): 1-item order median 14.8 ms; 8 concurrent orders median 75.8 ms per order.
+              </div>
+              <div class="actions">
+                <a class="btn-primary" href="demos/stockflow/">Try demo / <span lang="ja">デモ</span></a>
+                <a class="btn-ghost" href="https://github.com/batuhanfkose/stockflow-jawa">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="media-stage">
+              <div class="shot-frame">
+                <img src="assets/kanji-manji.png" alt="Kanji Manji mobile preview showing language selection and onboarding screen" width="412" height="824" loading="lazy">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">PWA / <span lang="ja">学習アプリ</span></span>
+                <h3>Kanji Manji</h3>
+              </div>
+              <div class="desc">
+                <p>Japanese kanji study PWA with Turkish and English interfaces.</p>
+                <p lang="ja" class="jp">トルコ語・英語UIに対応した漢字学習PWA。</p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">N3 only (96 cards)</span>
+              </div>
+              <div class="attribution">
+                Data: KANJIDIC2/JMdict © EDRDG, KanjiVG.
+                <a class="inline-link" href="demos/kanji-manji/sources.html">Data sources / <span lang="ja">出典</span></a>
+              </div>
+              <div class="stack">JavaScript · IndexedDB · Service Worker</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> CI: data, review and mobile browser flows passed.
+              </div>
+              <div class="actions">
+                <a class="btn-primary" href="demos/kanji-manji/">Try demo / <span lang="ja">デモ</span></a>
+                <span class="meta-pill">Source private / <span lang="ja">ソース非公開</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="media-stage">
+              <div class="shot-frame">
+                <img src="assets/toremate.png" alt="ToreMate mobile preview showing the exercise library and animation screen" width="412" height="824" loading="lazy">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">PWA / <span lang="ja">記録アプリ</span></span>
+                <h3>ToreMate</h3>
+              </div>
+              <div class="desc">
+                <p>Offline workout tracking PWA (ja/en/tr) with an exercise library and animations. The partner card is a local profile card only; there is no matching service.</p>
+                <p lang="ja" class="jp">オフライン対応のトレーニング記録PWA（日・英・トルコ語）。種目一覧とアニメーション付き。パートナーカードはローカルプロフィールのみで、マッチング機能はありません。</p>
+              </div>
+              <div class="stack">JavaScript · PWA</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> CI: 40/40 tests passed.
+              </div>
+              <div class="actions">
+                <a class="btn-primary" href="demos/toremate/">Try demo / <span lang="ja">デモ</span></a>
+                <span class="meta-pill">Source private / <span lang="ja">ソース非公開</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="media-stage">
+              <div class="shot-frame">
+                <img src="assets/safebite.png" alt="SafeBite Japan mobile prototype preview showing the onboarding screen" width="412" height="824" loading="lazy">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">Prototype / <span lang="ja">試作</span></span>
+                <h3>SafeBite Japan</h3>
+              </div>
+              <div class="desc">
+                <p>Allergen and dietary preference support prototype for Japan.</p>
+                <p lang="ja" class="jp">日本でのアレルゲン・食事条件の確認を支援する試作アプリ。</p>
+              </div>
+              <div class="note">
+                Web demo: no OCR; not a food-safety guarantee / <span lang="ja">安全を保証しません</span>
+              </div>
+              <div class="stack">Flutter · Dart · ML Kit OCR (mobile)</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> CI: 18 tests passed.
+              </div>
+              <div class="actions">
+                <a class="btn-primary" href="demos/safebite/">Try demo / <span lang="ja">デモ</span></a>
+                <span class="meta-pill">Source private / <span lang="ja">ソース非公開</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="result-stage" aria-label="Experiment result: 0 out of 10">
+              <div class="result-box">
+                <div class="result-value">0 / 10</div>
+                <div class="result-label">races found · threshold not met</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="status">Research / <span lang="ja">研究</span></span>
+                <h3>RaceProof</h3>
+              </div>
+              <div class="desc">
+                <p>Searched for concurrency races in 10 model-generated backends. In the pre-registered experiment, 0/10 races were found; no product was built because the pre-set threshold was not met.</p>
+                <p lang="ja" class="jp">モデルが生成した10個のバックエンドで競合状態を調査。事前登録した実験で0/10件だったため、事前基準を満たさず製品開発は見送りました。</p>
+              </div>
+              <div class="stack">Python</div>
+              <div class="verified">
+                <strong>Verified / <span lang="ja">検証</span>:</strong> Pre-registered experiment: 0/10 races found; pre-set threshold not met.
+              </div>
+              <div class="actions">
+                <span class="meta-pill">No app demo / <span lang="ja">デモなし</span></span>
+                <span class="meta-pill">Source private / <span lang="ja">ソース非公開</span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--wide">
+            <div class="card-body">
+              <div class="card-main">
+                <div class="card-head">
+                  <span class="status">Coursework / <span lang="ja">授業制作</span></span>
+                  <h3>BlogForge</h3>
+                </div>
+                <div class="desc">
+                  <p>Responsive static website exploring frontend layout and interaction.</p>
+                  <p lang="ja" class="jp">レスポンシブレイアウトと画面構成を学ぶWeb制作。</p>
+                </div>
+                <div class="stack">HTML · CSS · JavaScript</div>
+              </div>
+              <div class="actions">
+                <a class="btn-ghost" href="https://github.com/batuhanfkose/BlogForge-project">View repository ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>Batuhan F. Köse · Engineering Portfolio</footer>
+  </div>
+</body>
+</html>

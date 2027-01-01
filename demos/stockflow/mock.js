@@ -89,7 +89,7 @@
     }
     if (path === "/orders" && method === "POST") {
       need(roles, "SALES");
-      const key = headers["Idempotency-Key"];
+      const key = headers["Idempotency-Key"] && `${user}:${headers["Idempotency-Key"]}`;
       if (key && s.keys[key]) return s.orders[s.keys[key] - 1];
       const o = order(s, user, body); if (key) s.keys[key] = o.id; return o;
     }
